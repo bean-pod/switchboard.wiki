@@ -1,0 +1,40 @@
+# Switchboard System Tests
+The following features are tested with automated system tests.
+1. Create an encoder device
+2. Create a decoder device
+3. Create a stream between two devices
+4. Delete a stream
+
+## Create an Encoder device
+Test steps:
+1. Create a new device through the service API
+2. Create new encoder through the service API
+3. Open the device table page
+4. Assert that the encoder appears in the table
+
+## Create a decoder device
+Test steps:
+1. Create a new device through the service API
+2. Create new decoder through the service API
+3. Open the device table page
+4. Click the receiver tab
+4. Assert that the decoder appears in the table
+
+## Create a stream between two devices
+Test steps:
+1. Open the streams creation page
+2. Select the created sender
+3. Choose port 8080 from the dropdown
+4. Select the created receiver
+5. Choose port 8080 from the dropdown
+6. Click the stream button
+7. Refresh the page
+8. Assert that the stream appears in the list
+
+## Delete a stream
+Test steps:
+1. Open the stream creation page
+2. Press the delete button in the streams list
+3. Refresh the page
+4. Assert that the stream does not appear in the list
+

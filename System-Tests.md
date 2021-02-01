@@ -11,6 +11,7 @@ Test steps:
 2. Create new encoder through the service API
 3. Open the device table page
 4. Assert that the encoder appears in the table
+![Add encoder GIF](https://github.com/bean-pod/switchboard/blob/master/docs/assets/systemtests/add_encoder.gif)
 
 ## Create a decoder device
 Test steps:
@@ -19,6 +20,7 @@ Test steps:
 3. Open the device table page
 4. Click the receiver tab
 4. Assert that the decoder appears in the table
+![Add decoder GIF](https://github.com/bean-pod/switchboard/blob/master/docs/assets/systemtests/add_decoder.gif)
 
 ## Create a stream between two devices
 Test steps:
@@ -30,6 +32,7 @@ Test steps:
 6. Click the stream button
 7. Refresh the page
 8. Assert that the stream appears in the list
+![Create stream GIF](https://github.com/bean-pod/switchboard/blob/master/docs/assets/systemtests/create_stream.gif)
 
 ## Delete a stream
 Test steps:
@@ -37,4 +40,4 @@ Test steps:
 2. Press the delete button in the streams list
 3. Refresh the page
 4. Assert that the stream does not appear in the list
-
+![Delete stream GIF](https://github.com/bean-pod/switchboard/blob/master/docs/assets/systemtests/delete_stream.gif)

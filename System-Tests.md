@@ -1,9 +1,17 @@
 # Switchboard System Tests
 The following features are tested with automated system tests.
+1. Log in
 1. Create an encoder device
+3. View a device's logs
 2. Create a decoder device
 3. Create a stream between two devices
+6. View a stream's logs
 4. Delete a stream
+8. Rename a device
+9. Create a new user
+10. User's can only view devices they own
+
+## Log in
 
 ## Create an Encoder device
 Test steps:

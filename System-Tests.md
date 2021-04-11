@@ -1,25 +1,29 @@
 # Switchboard System Tests
 The following features are tested with automated system tests.
 1. Log in
-1. Create an encoder device
+2. Create an encoder device
 3. View a device's logs
-2. Create a decoder device
-3. Create a stream between two devices
+4. Create a decoder device
+5. Create a stream between two devices
 6. View a stream's logs
-4. Delete a stream
+7. Delete a stream
 8. Rename a device
 9. Create a new user
 10. User's can only view devices they own
 
 ## Log in
+Test steps:
 
-## Create an Encoder device
+## Create an encoder device
 Test steps:
 1. Create a new device through the service API
 2. Create new encoder through the service API
 3. Open the device table page
 4. Assert that the encoder appears in the table
 ![Add encoder GIF](https://github.com/bean-pod/switchboard/blob/master/docs/assets/systemtests/add_encoder.gif)
+
+## View a device's logs
+Test steps:
 
 ## Create a decoder device
 Test steps:
@@ -42,6 +46,9 @@ Test steps:
 8. Assert that the stream appears in the list
 ![Create stream GIF](https://github.com/bean-pod/switchboard/blob/master/docs/assets/systemtests/create_stream.gif)
 
+## View a stream's logs
+Test steps:
+
 ## Delete a stream
 Test steps:
 1. Open the stream creation page
@@ -49,3 +56,12 @@ Test steps:
 3. Refresh the page
 4. Assert that the stream does not appear in the list
 ![Delete stream GIF](https://github.com/bean-pod/switchboard/blob/master/docs/assets/systemtests/delete_stream.gif)
+
+## Rename a device
+Test steps:
+
+## Create a new user
+Test steps:
+
+## User's can only view devices they own
+Test steps:

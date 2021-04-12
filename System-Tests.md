@@ -79,10 +79,20 @@ Test steps:
 4. Edit the "Name" text field from "Device #1" to "Renamed Device"
 5. Press the save button
 6. Navigate back to the device list page
+7. Assert the name of the device changed
 
 
 ## Create a new user
 Test steps:
+1. Open the "Create a User" page
+2. Enter the new user's credentials
+3. Press "Create"
+4. Logout from the current user
+5. Log in using the new user's credentials
+6. Assert that the new user is redirected on the dashboard
 
 ## User's can only view devices they own
 Test steps:
+1. Make sure your are logged in with the newly created user from the previous step
+2. Open the device list page
+3. Assert that no devices appear.
